@@ -1,9 +1,14 @@
-### jsw2a
+## Public Data & AI-Assisted Development
 
-I'm interested in applying agentic programming, where AI coding agents work under human direction and review, to practical challenges with public government data: scattered files, inconsistent formats, and the work of checking results against official sources.
+Government agencies publish extensive datasets, but accessing, interpreting, and validating the information often remains challenging.
 
-**Project**
+These projects explore how human-directed AI coding agents can transform complex public datasets into practical, reliable applications.
 
-- [FEHB Finder](https://github.com/jsw2a/fehb-finder): compare Federal Employees Health Benefits (FEHB) plans and premium changes by ZIP code, built from public OPM data with a reproducible pipeline and independent validation. Live at [www.fehbfinder.com](https://www.fehbfinder.com/).
+### Projects
 
-These are personal learning projects. They are not affiliated with, endorsed by or supported by the U.S. government or any federal agency.
+- **[FEHB Finder](https://github.com/jsw2a/fehb-finder)** — Compare federal health plans, premiums, and benefits across 43,000+ ZIP codes. [Live application](https://www.fehbfinder.com/)
+- **[PharmDB](https://github.com/jsw2a/PharmDB)** — Explore FDA drug products, patents, and exclusivities across 27,000+ drug applications. [Live application](https://jsw2a.github.io/PharmDB/)
+
+Both projects emphasize data integrity, reproducible processes, independent verification against official sources, and transparent documentation of limitations.
+
+*Independent projects. Not affiliated with or endorsed by any government agency.*
